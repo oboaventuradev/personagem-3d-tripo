@@ -80,7 +80,7 @@ Primeiro simule (não envia nada e não gasta). A ordem dos arquivos importa:
 tripo make frente.jpg esquerda.jpg costas.jpg direita.jpg --model tripo-v3.1 -p texture_quality=detailed -p face_limit=20000 --dry-run --json
 ```
 
-Mostre `generation_credits_estimate` (em 11/2026 essa receita dava 40 créditos). Sem `--model`, a CLI usa o modelo P2, que
+Mostre o valor de `generation_credits_estimate`. Sem `--model`, a CLI usa o modelo P2, que
 custa bem mais por geração: só use se ela escolher. Com o "sim", rode o mesmo comando trocando `--dry-run` por `--yes`, e abra o
 `preview.png` para ela aprovar. Guarde o `task_id` do personagem.
 
@@ -92,7 +92,7 @@ A checagem diz se dá para animar:
 tripo anim check <task_id_do_personagem> --json
 ```
 
-Se `riggable` for verdadeiro, avise que o esqueleto é cobrado (cerca de 25 créditos em 11/2026) e, com o "sim":
+Se `riggable` for verdadeiro, avise que o esqueleto é cobrado à parte e, com o "sim":
 
 ```bash
 tripo anim rig <task_id_do_personagem> --rig-type biped --spec mixamo --out-format glb --json

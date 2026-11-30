@@ -82,16 +82,9 @@ Quando terminar, me peça as 4 fotos para criar meu personagem 3D.
 | Braços afastados e pernas separadas | Braços colados no corpo |
 | Mãos livres | Segurar objetos |
 
-## 💰 Quanto custa
+## 💰 Créditos
 
-A API da Tripo cobra créditos. Em **novembro de 2026**:
-
-```
-  personagem com textura detalhada (v3.1) ........ 40 créditos
-  esqueleto (rig) ................................ ~25 créditos
-```
-
-Preços mudam: a IA mostra a estimativa antes e **você decide**.
+A API da Tripo cobra créditos. A IA mostra a estimativa antes de gerar e **você decide**.
 
 ## 🛠️ Se preferir fazer na mão
 
