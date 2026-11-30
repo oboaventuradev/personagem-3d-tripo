@@ -56,7 +56,7 @@ Entre pelo link **antes** de fazer o login, para o desconto valer.
 ## 2️⃣ Copie e cole na sua IA
 
 ```
-Clone o repositório https://github.com/Boaventura2104/personagem-3d-tripo, leia o SKILL.md e configure a Tripo para mim:
+Clone o repositório https://github.com/oboaventuradev/personagem-3d-tripo, leia o SKILL.md e configure a Tripo para mim:
 rode "node instalar.mjs", faça meu login pelo navegador e me explique cada passo em português.
 Nunca me peça para colar a chave da API no chat e me avise do custo antes de gastar créditos.
 Quando terminar, me peça as 4 fotos para criar meu personagem 3D.
