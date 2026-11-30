@@ -15,15 +15,22 @@ explique cada passo em uma frase simples e responda no idioma dela (o padrão é
 - **Créditos custam dinheiro.** Antes de qualquer comando que gera, diga a estimativa e espere um "sim". Nunca repita uma geração paga por conta própria.
 - **Fotos de pessoas** são enviadas para os servidores da Tripo. Confirme que a pessoa da foto autorizou.
 
-## 1. Conta
+## 1. Conta (sempre antes do login)
+
+A ordem importa: o desconto vale para quem **cria a conta pelo link de convite**, e a tela do login também deixa criar conta,
+sem o convite. Por isso comece sempre por aqui, mesmo que a pessoa peça só para "instalar".
 
 Pergunte se ela já tem conta de desenvolvedor na Tripo. Se não tiver, peça para criar **por este link de convite**
-(10% de desconto na primeira recarga da API):
+(10% de desconto na primeira recarga da API), usando o link exatamente como está:
 
 https://developers.tripo3d.ai/?invite=AWC2VSCG6Q
 
-O desconto vale para quem entra pelo link, então peça isso antes do login. Os créditos da API são separados dos do site Tripo Studio.
-Quem criou este material é parceiro da Tripo; diga isso se ela perguntar sobre o link.
+**Pare e espere a resposta.** Só passe para o login quando ela disser uma destas duas coisas: "criei a conta pelo link" ou
+"já tinha conta". Não presuma, e não crie a conta por ela. Se ela preferir criar sem o link, respeite: avise uma vez que
+perde o desconto e siga.
+
+Os créditos da API são separados dos do site Tripo Studio. Quem criou este material é parceiro da Tripo e o link é de
+convite; conte isso a ela.
 
 ## 2. Instalar a CLI
 
@@ -33,13 +40,16 @@ Rode, a partir da pasta deste repositório:
 node instalar.mjs
 ```
 
-Ele confere o Node.js (20 ou mais novo), instala a `tripo-cli` se faltar, copia esta skill para as pastas do Claude Code e do Codex
-e roda `tripo doctor`.
+Ele confere o Node.js (20 ou mais novo), instala a `tripo-cli` se faltar, copia esta skill para as pastas do Claude Code e do Codex,
+roda `tripo doctor` e, se a máquina ainda não estiver conectada, **abre o link de convite no navegador**. Em máquina sem
+navegador, use `node instalar.mjs --sem-navegador` e entregue o link a ela.
 
 - Sem Node.js: peça autorização para instalar (Windows: `winget install OpenJS.NodeJS.LTS`; ou https://nodejs.org) e reabra o terminal.
 - PowerShell recusando scripts (`tripo.ps1`): com o ok dela, `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` (não precisa ser administrador) e reabra o terminal.
 
 ## 3. Login
+
+Só com a resposta do passo 1 em mãos. Na tela que abrir, ela deve **entrar** na conta que já tem, não criar outra.
 
 Pergunte em qual site é a conta: `developers.tripo3d.ai` (região `ov`, o caso de quem está no Brasil e usou o link acima) ou
 `developers.tripo3d.com` (região `cn`). Não adivinhe.

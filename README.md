@@ -51,7 +51,8 @@
 
 👉 **https://developers.tripo3d.ai/?invite=AWC2VSCG6Q**
 
-Entre pelo link **antes** de fazer o login, para o desconto valer.
+Crie a conta **por esse link, antes do login**: a tela de login também deixa criar conta, mas sem o desconto.
+O instalador abre o link para você.
 
 ## 2️⃣ Copie e cole na sua IA
 
